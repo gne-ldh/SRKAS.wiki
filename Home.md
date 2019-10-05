@@ -1,7 +1,7 @@
 ## Welcome to the SRKAS wiki!
 
 
-### WORKFLOW..
+### File Whereabouts
 
 - Modify database username and password, mail-driver and other email related connections, etc. are included in .env file. Modify it according to your needs.
 
